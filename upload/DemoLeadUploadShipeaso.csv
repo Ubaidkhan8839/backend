@@ -1,0 +1,4 @@
+First Name,Last Name,Address,City,State,Province,Postal Code,Date of Birth,Phone Number,Alternate Phone Number, Email,Lead Status, Gender, Description,Price,Product Name,Tracking Number,Quantity Order,Transporter,Delivery Boy Comment
+Harsh,Patel,Add1,Ahmedabad,Gujarat,Gujarat,380018,20-07-1993,99255959522,9.18E+11,test@gmail.com,NEW_USER,male,Description,50000,IPHONE,0E4KDJFH219,2,DELHEVIRY,DELIVERED
+YAKSH,,Add1,GUJRAT,Gujarat,Gujarat,380018,20-07-1993,9024245134,9.19E+11,test@gmail.com,NEW_USER,male,Description,60000,IPHONE,0E4KDJFHSDFD,1,AMAZON,PENDING
+DEEPAK,BARALA,Add1,JAIPUR,Gujarat,Gujarat,380018,20-07-1993,8696882588,9.19E+11,test@gmail.com,NEW_USER,male,Description,900000,IPHONE,0E4KDSADFA,3,FLIPKART,ON THE WAY
